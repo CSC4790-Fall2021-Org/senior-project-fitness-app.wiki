@@ -1,0 +1,8 @@
+### What I Did This Week:
+This week I got the app up and functioning. Once I made one page, making the rest of the pages was significantly easier. The hard part was figuring out android studio and the correct file structure, as well as installing a virtual device (Google Pixel 3) to run the app on. I made several pages, the front of the app leads to 3 main pages accessible via 3 buttons. For now the layout and funcitonality is very simple, the reccomendation system asks you how the exercise went and you respond bad, okay, or good and it will either increase or decrease the weight by 5 if you say bad or good and if you say okay it will tell you to stay at the same weight but try to do one more rep than last time. The reccomendation system uses the stored workout data, if no data is available for that exercise yet it will display a small message saying so. The workout database is pre-populated but there is also a feature to add your own exercises if yours is not on the list. The app can store workout data locally and then recall that data the next time you open the app. The visual appearance of the app is not that great yet but that is something I can easily work on next sprint.
+
+### What I am Doing Next Week:
+Next week I will be working on making the appearance of the app better through changing up the button and title visuals, giving it a more creative name than 'fitness app', and maybe work on giving different pages different color schemes/themes. I will also work on upgrading the reccomendation system to do more than it currently does, perhaps allow the user to give more complex feedback and then give more complex reccomendations using that data.
+
+### Blockers I am Facing:
+I am not facing any blockers at the moment
