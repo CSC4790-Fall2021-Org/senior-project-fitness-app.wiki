@@ -1,0 +1,8 @@
+### What I Did This Week:
+This week I continued working on giving exercises different groupings and tags within the database so that they can be sorted differently and ultimately to improve the reccomendation system as a whole by suggesting new workouts by muscle group. This "new workout suggestion" section will be a second branch of my reccomendation system, which currently handles reccomendations by altering either total weight or total reps via user feedback. The second new workout branch of the reccomendation system will not require user input, rather it will randomly select a workout from the selected muscle group and add it to their workout database for them to do next time. 
+
+### What I am Doing Next Week:
+Next week I would like to solidify the reccomendation system and also add youtube links to the workouts for the user to see a real time demonstration of the exercise, something I myself find very helpful when in the gym. Seeing the proper technique can best be captured via video, and this is a critical part of exercising thus I want to implement a video demonstration feature that will link to a youtube video demonstrating how to properly do the exercise if the user needs. I will also work on an option for a user to add their own youtube video link when they add a new workout to the database.
+
+### Blockers I am Facing:
+I am still working with getting the reccomendation system tweaked and how I want it for presentation but am not facing any serious blockers at the moment.
